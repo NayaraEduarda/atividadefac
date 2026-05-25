@@ -1,2 +1,2 @@
 # atividadefac
-site ultilizado para atividade da faculdade.
+site utilizado para atividade da faculdade.
